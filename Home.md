@@ -3,8 +3,8 @@
 ## [Functional Requirements](https://docs.google.com/spreadsheets/d/1P5sgK32PXdR3O1v7HK3MjQCqpxDluBqeWu8hrSH6mXs/edit#gid=0)
 
 ## Roles
-* Scrum Master : Δημήτρης Τόλιος
-* Front-End: Δημήτρης Τόλιος,Μιχάλης Θεοχάρης,Ποντικάκης Δημήτρης,Πεχλιβανίδης Κωστας
-* Back-end: Κωνσταντίνος Τσιτούμης
-* Database:Κωνσταντίνος Τσιτούμης
+* Scrum Master : [Dimitris Tolios](https://github.com/yoBoyio)
+* Front-End: [Dimitris Tolios](https://github.com/yoBoyio),[Michael Theocharis](https://github.com/michaeltheo),[Dimitris Pontikakis](https://github.com/Dpontika),[Kostantinos Pexlivanidis](https://github.com/kwstaspexli)
+* Back-end: [Konstantinos Tsitoumis](https://github.com/dinosts),[Kostantinos Pexlivanidis](https://github.com/kwstaspexli)
+* Database:[Konstantinos Tsitoumis](https://github.com/dinosts),[Michael Theocharis](https://github.com/michaeltheo),[Dimitris Pontikakis](https://github.com/Dpontika)
 
