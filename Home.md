@@ -2,6 +2,9 @@
 
 ## [Functional Requirements](https://docs.google.com/spreadsheets/d/1P5sgK32PXdR3O1v7HK3MjQCqpxDluBqeWu8hrSH6mXs/edit#gid=0)
 
+## [Er Diagram](https://drive.google.com/file/d/1Mk2BB9rBCMKUkaY_cuF4tS7FXSk9JQRJ/view?usp=sharing)
+
+
 ## Roles
 * Scrum Master : [Dimitris Tolios](https://github.com/yoBoyio)
 * Front-End: [Dimitris Tolios](https://github.com/yoBoyio),[Michael Theocharis](https://github.com/michaeltheo),[Dimitris Pontikakis](https://github.com/Dpontika),[Kostantinos Pexlivanidis](https://github.com/kwstaspexli)
