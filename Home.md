@@ -4,6 +4,7 @@
 
 ## [Er Diagram](https://drive.google.com/file/d/1Mk2BB9rBCMKUkaY_cuF4tS7FXSk9JQRJ/view?usp=sharing)
 
+## [Meetings](https://docs.google.com/document/d/1Ag9s6y5WApQONhXtw83eTMkjzRL-wYXbM8XJv06oyGM/edit)
 
 ## Roles
 * Scrum Master : [Dimitris Tolios](https://github.com/yoBoyio)
