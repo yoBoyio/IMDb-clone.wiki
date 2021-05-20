@@ -4,7 +4,7 @@
 
 ## [Functional Requirements](https://docs.google.com/spreadsheets/d/1P5sgK32PXdR3O1v7HK3MjQCqpxDluBqeWu8hrSH6mXs/edit#gid=0)
 
-## [Er Diagram](https://drive.google.com/file/d/1Mk2BB9rBCMKUkaY_cuF4tS7FXSk9JQRJ/view?usp=sharing)
+## [Er Diagram](https://drive.google.com/file/d/1bZZa3wkZLf8DLG8eL1GfWUd05P4vKLqv/view?usp=sharing)
 
 ## [Meetings](https://docs.google.com/document/d/1Ag9s6y5WApQONhXtw83eTMkjzRL-wYXbM8XJv06oyGM/edit)
 
