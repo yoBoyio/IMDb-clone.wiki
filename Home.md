@@ -12,5 +12,5 @@
 * Scrum Master : [Dimitris Tolios](https://github.com/yoBoyio)
 * Front-End: [Dimitris Tolios](https://github.com/yoBoyio),[Michael Theocharis](https://github.com/michaeltheo),[Dimitris Pontikakis](https://github.com/Dpontika),[Kostantinos Pexlivanidis](https://github.com/kwstaspexli)
 * Back-end: [Konstantinos Tsitoumis](https://github.com/dinosts),[Dimitris Tolios](https://github.com/yoBoyio)
-* Database:[Konstantinos Tsitoumis](https://github.com/dinosts),[Dimitris Pontikakis](https://github.com/Dpontika)
+* Database:[Konstantinos Tsitoumis](https://github.com/dinosts)
 
